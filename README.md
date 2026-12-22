@@ -2,7 +2,7 @@
 
 **Java Developer · Technical Lead at RedBank (Shahr Bank) · Tehran, Iran**
 
-I build web applications with Java and Spring, from the database to the user interface. I hold a B.Sc. in Computer Engineering (Software) and have 3+ years of professional experience in IT and web development.
+I build web applications with Java and Spring, from the database to the user interface. I hold a B.Sc. in Computer Engineering (Software) and have +5 years of professional experience in IT and web development.
 
 ## 🚀 Featured project
 
